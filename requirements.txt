@@ -1,0 +1,9 @@
+
+streamlit
+numpy
+tensorflow
+joblib
+pandas
+Pillow
+streamlit-drawable-canvas
+scikit-learn
