@@ -186,8 +186,12 @@ p {
 
 # Load handwritten digit model
 @st.cache_resource
+
+# Load handwritten digit model
+@st.cache_resource
 def load_digit_model():
     possible_paths = [
+        BASE_DIR / "digit_model.keras",
         BASE_DIR / "model" / "digit_model.keras",
         BASE_DIR / "models" / "digit_model.keras",
         BASE_DIR / "modules" / "model" / "digit_model.keras"
@@ -203,19 +207,32 @@ def load_digit_model():
 # Load student leave model
 @st.cache_resource
 def load_leave_model():
-    model_path = BASE_DIR / "model" / "leave_model.pkl"
+    possible_paths = [
+        BASE_DIR / "leave_model.pkl",
+        BASE_DIR / "model" / "leave_model.pkl",
+        BASE_DIR / "models" / "leave_model.pkl"
+    ]
 
-    if model_path.exists():
-        return joblib.load(model_path)
+    for path in possible_paths:
+        if path.exists():
+            return joblib.load(path)
 
     return None
 
 
+# Load email spam model
 @st.cache_resource
 def load_email_spam_model():
-    model_path = BASE_DIR / "model" / "email_spam_model.pkl"
-    if model_path.exists():
-        return joblib.load(model_path)
+    possible_paths = [
+        BASE_DIR / "email_spam_model.pkl",
+        BASE_DIR / "model" / "email_spam_model.pkl",
+        BASE_DIR / "models" / "email_spam_model.pkl"
+    ]
+
+    for path in possible_paths:
+        if path.exists():
+            return joblib.load(path)
+
     return None
 
 
