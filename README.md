@@ -7,6 +7,33 @@ MultiML is a machine learning-based web application developed using Python and S
 
 https://multiml-salman.streamlit.app/
 
+## Application Screenshots
+
+### Home Page
+![MultiML Home Page](screenshots/Screenshot%202026-12-29%20120423.png)
+
+### Handwritten Digit Recognition
+**Input:**
+![Digit Input](screenshots/digit_page.png)
+
+**Prediction:**
+![Digit Result](screenshots/digit_resultr.png)
+
+### Student Leave Prediction
+**Input:**
+![Leave Input](screenshots/leave_page.png)
+
+**Prediction:**
+![Leave Result](screenshots/leave_result.png)
+
+### Email Spam Detection
+**Input:**
+![Spam Input](screenshots/spam_page.png)
+
+**Prediction:**
+![Spam Result](screenshots/spam_result.png)
+
+
 ## Projects Included
 
 ### 1. Handwritten Digit Recognition
