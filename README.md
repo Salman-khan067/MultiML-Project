@@ -28,7 +28,7 @@ https://multiml-salman.streamlit.app/
 
 ### Email Spam Detection
 **Input:**
-![Spam Input](screenshots/spam_page.png)
+![Spam Input](screenshots/span_page.png)
 
 **Prediction:**
 ![Spam Result](screenshots/spam_result.png)
